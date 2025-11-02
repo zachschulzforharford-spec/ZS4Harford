@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Volunteer – Zach Schulz</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Zach Schulz</div>
+    <div class="menu-toggle">☰</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="issues.html">Issues</a></li>
+        <li><a href="volunteer.html" class="active">Volunteer</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="banner"><h1>Volunteer With Us</h1></section>
+  <main class="main">
+    <form class="card">
+      <label for="name">Name:</label><input type="text" id="name" required>
+      <label for="email">Email:</label><input type="email" id="email" required>
+      <label for="interest">How you'd like to help:</label>
+      <select id="interest" required>
+        <option>Canvassing</option><option>Events</option><option>Calls</option><option>Signs</option>
+      </select>
+      <button class="button">Sign Up</button>
+    </form>
+  </main>
+  <footer>&copy; 2025 Zach Schulz Campaign</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

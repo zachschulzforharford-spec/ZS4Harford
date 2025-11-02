@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Zach Schulz</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Zach Schulz</div>
+    <div class="menu-toggle">☰</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="issues.html">Issues</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="banner"><h1>About Zach</h1></section>
+  <main class="main">
+    <section>
+      <h2 class="section-title">My Story</h2>
+      <p>Write your biography here. Community roots, education, experience, and why you're running.</p>
+    </section>
+  </main>
+
+  <footer>&copy; 2025 Zach Schulz Campaign</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Issues – Zach Schulz</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Zach Schulz</div>
+    <div class="menu-toggle">☰</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="issues.html" class="active">Issues</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="banner"><h1>Platform & Priorities</h1></section>
+  <main class="main">
+    <div class="card"><h3>Education</h3><p>Support schools and students.</p></div>
+    <div class="card"><h3>Safety</h3><p>Support first responders and community policing.</p></div>
+    <div class="card"><h3>Local Economy</h3><p>Grow small business & job training.</p></div>
+  </main>
+
+  <footer>&copy; 2025 Zach Schulz Campaign</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

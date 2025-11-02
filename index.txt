@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zach Schulz for Harford County Council – District C</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Zach Schulz</div>
+    <div class="menu-toggle">☰</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="issues.html">Issues</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <h1>Zach Schulz for Harford County Council – District C</h1>
+  </section>
+
+  <main class="main">
+    <section>
+      <h2 class="section-title">Join Us</h2>
+      <p>Thank you for visiting the campaign website. I’m Zach Schulz, running for County Council in District C of Harford County.</p>
+      <a class="button" href="volunteer.html">Get Involved</a>
+    </section>
+
+    <section>
+      <h2 class="section-title">Why this Matters</h2>
+      <div class="card"><h3>Community First</h3><p>Putting residents first in all decisions.</p></div>
+      <div class="card"><h3>Smart Growth</h3><p>Planning a sustainable future for Harford County.</p></div>
+      <div class="card"><h3>Fiscal Discipline</h3><p>Responsible budgeting and transparency.</p></div>
+    </section>
+  </main>
+
+  <footer>&copy; 2025 Zach Schulz Campaign</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
